@@ -15,10 +15,12 @@ Inference time is benchmarked against the analytical simulator.
 
 Euler-Bernoulli beam theory (point load at free end):
 
-  I  = (b × h³) / 12                         [second moment of area, m⁴]
-  δ  = (F × L³) / (3 × E × I)                [tip deflection, m]
-  σ  = (F × L × (h/2)) / I                   [max bending stress, Pa]
-  f₁ = (1/2π) × √(3EI / (ρ × A × L³))       [first natural frequency, Hz]
+| Quantity | Equation | Description |
+|----------|----------|-------------|
+| `I` | `I = (b * h^3) / 12` | Second moment of area, m^4 |
+| `delta` | `delta = (F * L^3) / (3 * E * I)` | Tip deflection, m |
+| `sigma` | `sigma = (F * L * (h / 2)) / I` | Max bending stress, Pa |
+| `f1` | `f1 = (1 / (2 * pi)) * sqrt(3 * E * I / (rho * A * L^3))` | First natural frequency, Hz |
 
 ## Inputs (features)
 
